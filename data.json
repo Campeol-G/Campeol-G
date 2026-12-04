@@ -45,13 +45,13 @@
     }
   ],
   "activity": {
-    "streak": 0,
+    "streak": 1,
     "longest_streak": 64,
-    "commits": 789,
+    "commits": 790,
     "lines_added": 119437,
     "lines_deleted": 33898,
     "repos": 7,
-    "open_prs": 0,
+    "open_prs": 1,
     "open_issues": 0,
     "languages": {
       "Java": 0.9471,
@@ -62,7 +62,7 @@
       "CSS": 0.0004,
       "HTML": 0.0003
     },
-    "working_on": "learn-anything",
+    "working_on": "Nothing-Launcher",
     "projects": [
       {
         "name": "ChicoBot",
