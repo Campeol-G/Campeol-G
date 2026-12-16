@@ -45,24 +45,24 @@
     }
   ],
   "activity": {
-    "streak": 0,
+    "streak": 1,
     "longest_streak": 64,
-    "commits": 950,
-    "lines_added": 158597,
-    "lines_deleted": 39944,
+    "commits": 951,
+    "lines_added": 158645,
+    "lines_deleted": 39984,
     "repos": 7,
     "open_prs": 0,
     "open_issues": 0,
     "languages": {
-      "Java": 0.9579,
+      "Java": 0.9578,
       "Python": 0.0217,
-      "Shell": 0.0136,
+      "Shell": 0.0137,
       "TypeScript": 0.0045,
       "Batchfile": 0.0017,
       "CSS": 0.0003,
       "HTML": 0.0003
     },
-    "working_on": "Nothing-Launcher",
+    "working_on": "SuperJogoDaVelha",
     "projects": [
       {
         "name": "ChicoBot",
