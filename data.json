@@ -45,9 +45,9 @@
     }
   ],
   "activity": {
-    "streak": 0,
+    "streak": 6,
     "longest_streak": 64,
-    "commits": 951,
+    "commits": 1620,
     "lines_added": 158645,
     "lines_deleted": 39984,
     "repos": 7,
